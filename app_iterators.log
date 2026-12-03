@@ -1,0 +1,13 @@
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: a
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: b
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: c
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: d
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: e
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: f
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: h
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: False
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: 1
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: 2
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - Результат: None
+2026-12-03 14:27:13 - __next__ - Аргументы: (<__main__.FlatIterator object at 0x0000013AA31D8590>) - ОШИБКА: 
+2026-12-03 14:27:13 - flat_generator - Аргументы: ([['a', 'b', 'c'], ['d', 'e', 'f', 'h', False], [1, 2, None]]) - Результат: <generator object flat_generator at 0x0000013AA31E20A0>
